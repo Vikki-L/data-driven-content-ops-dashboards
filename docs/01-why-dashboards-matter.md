@@ -3,7 +3,7 @@
 ## 🌍 Business Context
 
 一个北美 AI 教育出海产品的运营 KPI：
-- **200+ 北美校园大使**（Creator）每周拍视频
+- **600+ 北美校园大使**（Creator）每周拍视频
 - **10 人 Coach 团队**负责日常对接 + 内容指导
 - **每周处理 2000+ 视频**在 TikTok / Instagram / YouTube 投放
 - **70+ 爆款 Hook 模板**沉淀下来供 Creator 参考
